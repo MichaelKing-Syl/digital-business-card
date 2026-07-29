@@ -1,3 +1,4 @@
+import "./index.css";
 import profilePic from "./assets/profile.jpg";
 
 function App() {
@@ -51,7 +52,7 @@ function App() {
         <div className="mt-8">
            <h2 className="text-xl font-semibold mb-4 text-blue-700">
               Projects
-           </h2>
+            </h2>
 
         <div className="grid grid-cols-2 gap-4">
     
